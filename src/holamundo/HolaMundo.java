@@ -25,7 +25,20 @@ public class HolaMundo {
        a1.imprimir();
        
         
-        
+        Estudiante a2= new Estudiante();
+       a2.nombre="Mario";
+       a2.apellido="Palma";
+       a2.cedula=11111;
+       
+       a2.imprimir();
+       
+       Estudiante a3= new Estudiante();
+       a3.nombre="Mario";
+       a3.apellido="Palma";
+       a3.cedula=11111;
+       
+       a3.imprimir();
+       
        
        Maestro m1=new Maestro();
        m1.nombre="Alicia";
